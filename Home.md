@@ -10,6 +10,8 @@
 
 ### FUNCTIONAL HUGE NUMBER CLASS ( @ FLOATING POINT ) is also available !
 
+[Personal Web Site](http://www13.plala.or.jp/beni/basic/)
+
 # ALL OF THIS PROJECT IS EXPERIMENTAL AND UNDER CONSTRUCTION !
 
 
