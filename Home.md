@@ -1,18 +1,17 @@
+# Welcome to the basic-on-the-canvas wiki!
+
 ![IMAGE OF BASIC](http://www13.plala.or.jp/beni/basic/img/basic.png)
 
-# Welcome to the boc wiki!
+## BASIC ON THE CANVAS is for drawing lib for canvas @ HTML5 with some retro basic commands.
 
-## BASIC OF THE CANVAS is for drawing lib for canvas @ HTML5 with some retro basic commands.
+![](http://www13.plala.or.jp/beni/basic/img/sample01.png)
+### ( SAMPLE-01 : REVIVAL OF OLD BASIC CODES.)
 
-## As a sample , It contains Huge number calculator.
+## It contains Huge number calculator.
 
 ![IMAGE OF CALC](http://www13.plala.or.jp/beni/basic/img/calc.png) 
 
 ### FUNCTIONAL HUGE NUMBER CLASS ( @ FLOATING POINT ) is also available !
 
+For more samples, please visit !
 [Personal Web Site](http://www13.plala.or.jp/beni/basic/)
-
-# ALL OF THIS PROJECT IS EXPERIMENTAL AND UNDER CONSTRUCTION !
-
-
-
